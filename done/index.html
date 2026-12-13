@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF7F2">
+<title>تأیید سفارش آزمایشی · قفسه · کتاب‌فروشی آنلاین</title>
+<link rel="preload" href="../static/fonts/Estedad-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../static/css/app.css?v=fe704739">
+<script type="module" src="../static/js/confirmation.js?v=5985de8e"></script>
+</head>
+<body>
+<div class="concept">نمونه‌کار مفهومی · ساختهٔ <b>کدیتا</b></div>
+<header class="top">
+  <a class="brand" href="../">قفسه<small>کتاب‌فروشی آنلاین</small></a>
+  <a class="cart-link" href="../cart/" aria-label="سبد خرید">
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 7h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 7Z M9 7V6a3 3 0 0 1 6 0v1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    <span class="badge" data-cart-count aria-hidden="true" hidden></span>
+  </a>
+</header>
+<main class="page">
+
+<section data-filled hidden>
+  <div class="panel confirmation">
+    <span class="confirmation-mark" aria-hidden="true">✓</span>
+    <h1 class="flow-title">سفارش آزمایشی ثبت شد</h1>
+    <p class="reference">شمارهٔ سفارش <bdi data-reference></bdi></p>
+    <p class="muted">در فروشگاه واقعی، برای هماهنگی پرداخت و ارسال با شما تماس می‌گیرند.</p>
+  </div>
+
+<section class="panel order-summary" aria-label="خلاصهٔ سفارش">
+  <h2>خلاصهٔ سفارش</h2>
+  <ul class="summary-items" data-summary></ul>
+  <div class="total"><span>جمع کل</span><strong data-summary-total></strong></div>
+</section>
+
+  <a class="btn btn-primary" href="../">بازگشت به فروشگاه</a>
+</section>
+<div class="empty" data-empty hidden>
+  <p>سفارش آزمایشی در این تب پیدا نشد.</p>
+  <a href="../">بازگشت به فروشگاه</a>
+</div>
+<noscript><p class="panel">برای مشاهدهٔ خلاصهٔ سفارش، جاوااسکریپت را فعال کنید.</p></noscript>
+
+</main>
+<footer class="foot">
+  <p>قفسه · ارسال به سراسر ایران</p>
+  <p class="muted">این فروشگاه نمونه‌ای مفهومی است و سفارش واقعی ثبت نمی‌کند.</p>
+</footer>
+</body>
+</html>

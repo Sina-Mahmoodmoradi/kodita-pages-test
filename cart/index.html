@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF7F2">
+<title>سبد خرید · قفسه · کتاب‌فروشی آنلاین</title>
+<link rel="preload" href="../static/fonts/Estedad-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../static/css/app.css?v=fe704739">
+<script type="module" src="../static/js/cart-page.js?v=c19cb213"></script>
+</head>
+<body>
+<div class="concept">نمونه‌کار مفهومی · ساختهٔ <b>کدیتا</b></div>
+<header class="top">
+  <a class="brand" href="../">قفسه<small>کتاب‌فروشی آنلاین</small></a>
+  <a class="cart-link" href="../cart/" aria-label="سبد خرید">
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 7h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 7Z M9 7V6a3 3 0 0 1 6 0v1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    <span class="badge" data-cart-count aria-hidden="true" hidden></span>
+  </a>
+</header>
+<main class="page">
+
+<nav class="crumbs"><a href="../">همهٔ کتاب‌ها</a></nav>
+<h1 class="flow-title">سبد خرید</h1>
+<p class="notice warn" data-storage-error role="status" hidden>ذخیرهٔ سبد در این مرورگر در دسترس نیست.</p>
+<p class="search-status" data-cart-status role="status"></p>
+
+<section data-filled hidden>
+  <ul class="cart-items" data-items aria-label="کتاب‌های سبد خرید"></ul>
+  <div class="panel cart-total">
+    <div class="total"><span>جمع کل</span><strong data-cart-total></strong></div>
+    <a class="btn btn-primary" href="../checkout/">ثبت سفارش</a>
+  </div>
+</section>
+
+<div class="empty" data-empty hidden>
+  <p>سبد خرید خالی است.</p>
+  <a href="../">بازگشت به کاتالوگ</a>
+</div>
+<noscript><p class="panel">برای استفاده از سبد خرید، جاوااسکریپت را فعال کنید.</p></noscript>
+
+<template data-cart-row>
+  <li class="panel cart-item">
+    <a class="cart-cover" data-book-link tabindex="-1" aria-hidden="true"><img data-cover alt="" width="52" height="76"></a>
+    <div class="cart-item-body">
+      <a class="cart-title" data-book-link data-title></a>
+      <p class="muted" data-unit-price></p>
+      <div class="cart-controls">
+        <div class="stepper" aria-label="تعداد کتاب">
+          <button type="button" data-op="inc">+</button>
+          <output data-quantity></output>
+          <button type="button" data-op="dec">−</button>
+        </div>
+        <button class="remove" type="button" data-op="remove">حذف</button>
+      </div>
+    </div>
+  </li>
+</template>
+
+</main>
+<footer class="foot">
+  <p>قفسه · ارسال به سراسر ایران</p>
+  <p class="muted">این فروشگاه نمونه‌ای مفهومی است و سفارش واقعی ثبت نمی‌کند.</p>
+</footer>
+</body>
+</html>

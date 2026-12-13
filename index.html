@@ -1,19 +1,311 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>تست انتشار کدیتا</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF7F2">
+<title>قفسه · کتاب‌فروشی آنلاین</title>
+<link rel="preload" href="./static/fonts/Estedad-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./static/css/app.css?v=fe704739">
+<script type="module" src="./static/js/catalog.js?v=06820e9d"></script>
 </head>
 <body>
-  <h1>صفحهٔ آزمایشی کدیتا باز شد</h1>
-  <button id="test" type="button">تست جاوااسکریپت</button>
-  <p id="result" role="status"></p>
+<div class="concept">نمونه‌کار مفهومی · ساختهٔ <b>کدیتا</b></div>
+<header class="top">
+  <a class="brand" href="./">قفسه<small>کتاب‌فروشی آنلاین</small></a>
+  <a class="cart-link" href="./cart/" aria-label="سبد خرید">
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 7h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 7Z M9 7V6a3 3 0 0 1 6 0v1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    <span class="badge" data-cart-count aria-hidden="true" hidden></span>
+  </a>
+</header>
+<main class="page">
 
-  <script>
-    document.querySelector("#test").addEventListener("click", () => {
-      document.querySelector("#result").textContent = "جاوااسکریپت کار می‌کند.";
-    });
-  </script>
+<form class="search" action="./" method="get" role="search">
+  <input type="search" name="q" placeholder="جست‌وجوی عنوان، نویسنده یا مترجم" aria-label="جست‌وجو">
+</form>
+
+<nav class="chips" aria-label="دسته‌بندی">
+  <a href="./" data-category="" class="on" aria-current="true">همه</a>
+  <a href="./?cat=iranian-novel" data-category="iranian-novel">رمان ایرانی</a><a href="./?cat=foreign-novel" data-category="foreign-novel">رمان خارجی</a><a href="./?cat=psychology" data-category="psychology">روان‌شناسی و خودیاری</a><a href="./?cat=kids" data-category="kids">کودک و نوجوان</a>
+</nav>
+
+<p class="search-status" role="status"></p>
+<ul class="grid">
+
+  <li class="card" data-search-text="بوف کور صادق هدایت" data-category="iranian-novel">
+    <a href="./book/boof-e-koor/">
+      <img src="./static/covers/boof-e-koor.webp" alt="جلد بوف کور" width="225" height="330" loading="lazy">
+
+      <h2>بوف کور</h2>
+      <p class="author">صادق هدایت</p>
+      <p class="price">۳۸۰٬۰۰۰ تومان</p>
+      <span class="stock in">موجود</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="سووشون سیمین دانشور" data-category="iranian-novel">
+    <a href="./book/savushun/">
+      <img src="./static/covers/savushun.webp" alt="جلد سووشون" width="225" height="330" loading="lazy">
+
+      <h2>سووشون</h2>
+      <p class="author">سیمین دانشور</p>
+      <p class="price">۷۴۴٬۰۰۰ تومان</p>
+      <span class="stock in">موجود</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="چراغ ها را من خاموش می کنم زویا پیرزاد" data-category="iranian-novel">
+    <a href="./book/cheragh-ha/">
+      <img src="./static/covers/cheragh-ha.webp" alt="جلد چراغ‌ها را من خاموش می‌کنم" width="225" height="330" loading="lazy">
+
+      <h2>چراغ‌ها را من خاموش می‌کنم</h2>
+      <p class="author">زویا پیرزاد</p>
+      <p class="price">۷۶۰٬۰۰۰ تومان</p>
+      <span class="stock in">موجود</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="جای خالی سلوچ محمود دولت ابادی" data-category="iranian-novel">
+    <a href="./book/jaye-khali-soluch/">
+      <img src="./static/covers/jaye-khali-soluch.webp" alt="جلد جای خالی سلوچ" width="225" height="330" loading="lazy">
+
+      <h2>جای خالی سلوچ</h2>
+      <p class="author">محمود دولت‌آبادی</p>
+      <p class="price">۱٬۵۲۰٬۰۰۰ تومان</p>
+      <span class="stock in">موجود</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="شازده احتجاب هوشنگ گلشیری" data-category="iranian-novel">
+    <a href="./book/shazdeh-ehtejab/">
+      <img src="./static/covers/shazdeh-ehtejab.webp" alt="جلد شازده احتجاب" width="225" height="330" loading="lazy">
+
+      <h2>شازده احتجاب</h2>
+      <p class="author">هوشنگ گلشیری</p>
+      <p class="price">۳۶۱٬۰۰۰ تومان</p>
+      <span class="stock out">ناموجود</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="پاییز فصل اخر سال است نسیم مرعشی" data-category="iranian-novel">
+    <a href="./book/paeez-fasl-e-akhar/">
+      <img src="./static/covers/paeez-fasl-e-akhar.webp" alt="جلد پاییز فصل آخر سال است" width="225" height="330" loading="lazy">
+
+      <h2>پاییز فصل آخر سال است</h2>
+      <p class="author">نسیم مرعشی</p>
+      <p class="price">۵۴۰٬۰۰۰ تومان</p>
+      <span class="stock in">موجود</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="صد سال تنهایی گابریل گارسیا مارکز بهمن فرزانه" data-category="foreign-novel">
+    <a href="./book/sad-sal-tanhaei/">
+      <img src="./static/covers/sad-sal-tanhaei.webp" alt="جلد صد سال تنهایی" width="225" height="330" loading="lazy">
+
+      <h2>صد سال تنهایی</h2>
+      <p class="author">گابریل گارسیا مارکز</p>
+      <p class="price">۱٬۰۲۶٬۰۰۰ تومان</p>
+      <span class="stock low">فقط ۲ عدد</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="بیگانه البر کامو خشایار دیهیمی" data-category="foreign-novel">
+    <a href="./book/bigane/">
+      <img src="./static/covers/bigane.webp" alt="جلد بیگانه" width="225" height="330" loading="lazy">
+
+      <h2>بیگانه</h2>
+      <p class="author">آلبر کامو</p>
+      <p class="price">۲۳۷٬۵۰۰ تومان</p>
+      <span class="stock in">موجود</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="1984 جورج اورول رضا اسکندری اذر" data-category="foreign-novel">
+    <a href="./book/1984/">
+      <img src="./static/covers/1984.webp" alt="جلد ۱۹۸۴" width="225" height="330" loading="lazy">
+
+      <h2>۱۹۸۴</h2>
+      <p class="author">جورج اورول</p>
+      <p class="price"><del>۴۳۵٬۰۰۰ تومان</del>۳۹۱٬۵۰۰ تومان</p>
+      <span class="stock in">موجود</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="جنایت و مکافات فئودور داستایفسکی اصغر رستگار" data-category="foreign-novel">
+    <a href="./book/jenayat-va-mokafat/">
+      <img src="./static/covers/jenayat-va-mokafat.webp" alt="جلد جنایت و مکافات" width="225" height="330" loading="lazy">
+
+      <h2>جنایت و مکافات</h2>
+      <p class="author">فئودور داستایفسکی</p>
+      <p class="price"><del>۱٬۸۷۵٬۰۰۰ تومان</del>۱٬۷۸۱٬۲۵۰ تومان</p>
+      <span class="stock in">موجود</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="کافکا در کرانه هاروکی موراکامی مهدی غبرایی" data-category="foreign-novel">
+    <a href="./book/kafka-dar-karane/">
+      <img src="./static/covers/kafka-dar-karane.webp" alt="جلد کافکا در کرانه" width="225" height="330" loading="lazy">
+
+      <h2>کافکا در کرانه</h2>
+      <p class="author">هاروکی موراکامی</p>
+      <p class="price">۱٬۲۰۰٬۰۰۰ تومان</p>
+      <span class="stock in">موجود</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="ملت عشق الیف شافاک فاطمه قربان زاده" data-category="foreign-novel">
+    <a href="./book/mellat-e-eshgh/">
+      <img src="./static/covers/mellat-e-eshgh.webp" alt="جلد ملت عشق" width="225" height="330" loading="lazy">
+
+      <h2>ملت عشق</h2>
+      <p class="author">الیف شافاک</p>
+      <p class="price"><del>۱٬۱۸۸٬۰۰۰ تومان</del>۱٬۰۶۹٬۲۰۰ تومان</p>
+      <span class="stock in">موجود</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="انسان در جست وجوی معنا ویکتور فرانکل امیر لاهوتی" data-category="psychology">
+    <a href="./book/ensan-dar-jostojoo/">
+      <img src="./static/covers/ensan-dar-jostojoo.webp" alt="جلد انسان در جست‌وجوی معنا" width="225" height="330" loading="lazy">
+
+      <h2>انسان در جست‌وجوی معنا</h2>
+      <p class="author">ویکتور فرانکل</p>
+      <p class="price">۴۲۷٬۵۰۰ تومان</p>
+      <span class="stock in">موجود</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="هنر شفاف اندیشیدن رولف دوبلی علی شهروز" data-category="psychology">
+    <a href="./book/honar-e-shafaf/">
+      <img src="./static/covers/honar-e-shafaf.webp" alt="جلد هنر شفاف اندیشیدن" width="225" height="330" loading="lazy">
+
+      <h2>هنر شفاف اندیشیدن</h2>
+      <p class="author">رولف دوبلی</p>
+      <p class="price">۱٬۱۴۰٬۰۰۰ تومان</p>
+      <span class="stock in">موجود</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="اثر مرکب دارن هاردی شاهین بیات" data-category="psychology">
+    <a href="./book/asar-e-morakkab/">
+      <img src="./static/covers/asar-e-morakkab.webp" alt="جلد اثر مرکب" width="225" height="330" loading="lazy">
+
+      <h2>اثر مرکب</h2>
+      <p class="author">دارن هاردی</p>
+      <p class="price">۹۰۰٬۰۰۰ تومان</p>
+      <span class="stock in">موجود</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="عادت های اتمی جیمز کلیر هادی بهمنی" data-category="psychology">
+    <a href="./book/adat-haye-atomi/">
+      <img src="./static/covers/adat-haye-atomi.webp" alt="جلد عادت‌های اتمی" width="225" height="330" loading="lazy">
+
+      <h2>عادت‌های اتمی</h2>
+      <p class="author">جیمز کلیر</p>
+      <p class="price">۷۵۰٬۵۰۰ تومان</p>
+      <span class="stock low">فقط ۱ عدد</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="قورباغه ات را قورت بده برایان تریسی بهناز اورنگی" data-category="psychology">
+    <a href="./book/ghurbaghe/">
+      <img src="./static/covers/ghurbaghe.webp" alt="جلد قورباغه‌ات را قورت بده" width="225" height="330" loading="lazy">
+
+      <h2>قورباغه‌ات را قورت بده</h2>
+      <p class="author">برایان تریسی</p>
+      <p class="price">۳۶۰٬۰۰۰ تومان</p>
+      <span class="stock in">موجود</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="هنر ظریف بی خیالی مارک منسون منیژه شیخ جوادی" data-category="psychology">
+    <a href="./book/honar-e-zarif/">
+      <img src="./static/covers/honar-e-zarif.webp" alt="جلد هنر ظریف بی‌خیالی" width="225" height="330" loading="lazy">
+
+      <h2>هنر ظریف بی‌خیالی</h2>
+      <p class="author">مارک منسون</p>
+      <p class="price"><del>۳۴۰٬۰۰۰ تومان</del>۳۰۶٬۰۰۰ تومان</p>
+      <span class="stock in">موجود</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="شازده کوچولو انتوان دو سنت اگزوپری محمد قاضی" data-category="kids">
+    <a href="./book/shazdeh-koochooloo/">
+      <img src="./static/covers/shazdeh-koochooloo.webp" alt="جلد شازده کوچولو" width="225" height="330" loading="lazy">
+
+      <h2>شازده کوچولو</h2>
+      <p class="author">آنتوان دو سنت‌اگزوپری</p>
+      <p class="price">۳۳۲٬۵۰۰ تومان</p>
+      <span class="stock low">فقط ۳ عدد</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="ماهی سیاه کوچولو صمد بهرنگی" data-category="kids">
+    <a href="./book/mahi-siah/">
+      <img src="./static/covers/mahi-siah.webp" alt="جلد ماهی سیاه کوچولو" width="225" height="330" loading="lazy">
+
+      <h2>ماهی سیاه کوچولو</h2>
+      <p class="author">صمد بهرنگی</p>
+      <p class="price">۴۲۷٬۵۰۰ تومان</p>
+      <span class="stock in">موجود</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="قصه های مجید هوشنگ مرادی کرمانی" data-category="kids">
+    <a href="./book/ghesse-haye-majid/">
+      <img src="./static/covers/ghesse-haye-majid.webp" alt="جلد قصه‌های مجید" width="225" height="330" loading="lazy">
+
+      <h2>قصه‌های مجید</h2>
+      <p class="author">هوشنگ مرادی کرمانی</p>
+      <p class="price">۷۸۳٬۰۰۰ تومان</p>
+      <span class="stock in">موجود</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="چارلی و کارخانه شکلات سازی رولد دال محبوبه نجف خانی" data-category="kids">
+    <a href="./book/charlie/">
+      <img src="./static/covers/charlie.webp" alt="جلد چارلی و کارخانهٔ شکلات‌سازی" width="225" height="330" loading="lazy">
+
+      <h2>چارلی و کارخانهٔ شکلات‌سازی</h2>
+      <p class="author">رولد دال</p>
+      <p class="price">۷۵۶٬۰۰۰ تومان</p>
+      <span class="stock in">موجود</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="هری پاتر و سنگ جادو جی. کی. رولینگ سعید کبریایی" data-category="kids">
+    <a href="./book/harry-potter-1/">
+      <img src="./static/covers/harry-potter-1.webp" alt="جلد هری پاتر و سنگ جادو" width="225" height="330" loading="lazy">
+
+      <h2>هری پاتر و سنگ جادو</h2>
+      <p class="author">جی. کی. رولینگ</p>
+      <p class="price">۸۴۵٬۵۰۰ تومان</p>
+      <span class="stock in">موجود</span>
+    </a>
+  </li>
+
+  <li class="card" data-search-text="قصه های خوب برای بچه های خوب مهدی اذریزدی" data-category="kids">
+    <a href="./book/ghesse-haye-khoob/">
+      <img src="./static/covers/ghesse-haye-khoob.webp" alt="جلد قصه‌های خوب برای بچه‌های خوب" width="225" height="330" loading="lazy">
+
+      <h2>قصه‌های خوب برای بچه‌های خوب</h2>
+      <p class="author">مهدی آذریزدی</p>
+      <p class="price">۳٬۳۲۵٬۰۰۰ تومان</p>
+      <span class="stock out">ناموجود</span>
+    </a>
+  </li>
+
+</ul>
+<div class="empty" hidden>
+  <p>کتابی پیدا نشد.</p>
+  <a href="./">همهٔ کتاب‌ها</a>
+</div>
+
+</main>
+<footer class="foot">
+  <p>قفسه · ارسال به سراسر ایران</p>
+  <p class="muted">این فروشگاه نمونه‌ای مفهومی است و سفارش واقعی ثبت نمی‌کند.</p>
+</footer>
 </body>
 </html>
