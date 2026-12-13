@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تست انتشار کدیتا</title>
+</head>
+<body>
+  <h1>صفحهٔ آزمایشی کدیتا باز شد</h1>
+  <button id="test" type="button">تست جاوااسکریپت</button>
+  <p id="result" role="status"></p>
+
+  <script>
+    document.querySelector("#test").addEventListener("click", () => {
+      document.querySelector("#result").textContent = "جاوااسکریپت کار می‌کند.";
+    });
+  </script>
+</body>
+</html>
