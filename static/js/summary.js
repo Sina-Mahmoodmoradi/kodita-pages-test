@@ -9,7 +9,7 @@ export function renderSummary(cart) {
     const row = document.createElement("li");
     row.className = "summary-row";
     const item = document.createElement("span");
-    item.textContent = `${book.title} · ${fa(quantity)} نسخه`;
+    item.textContent = `${book.title} (${fa(quantity)} نسخه)`;
     const amount = document.createElement("strong");
     amount.textContent = toman(book.price * quantity);
     row.append(item, amount);
