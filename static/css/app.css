@@ -202,3 +202,82 @@ h1, h2, h3, p { margin: 0; }
 .confirmation-mark { display: inline-grid; place-items: center; width: 40px; height: 40px; margin-bottom: 8px; border-radius: 50%; background: #E4EFEA; color: var(--accent); font-weight: 800; }
 .reference { margin-bottom: 8px; font-weight: 800; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Keep the full category list visible with touch, mouse, and keyboard. */
+.chips {
+  flex-wrap: wrap;
+  margin: 12px 0 16px;
+  padding: 0;
+  overflow: visible;
+}
+.chips a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+}
+
+@media (min-width: 600px) {
+  :root {
+    --content-width: 1200px;
+    --content-gutter: clamp(24px, 3.25vw, 40px);
+  }
+
+  body { max-width: none; }
+  .top {
+    padding-inline: max(var(--content-gutter), calc((100% - var(--content-width)) / 2 + var(--content-gutter)));
+  }
+  .page {
+    width: 100%;
+    max-width: var(--content-width);
+    margin-inline: auto;
+    padding: 26px var(--content-gutter) 40px;
+  }
+  .brand { font-size: 26px; }
+  .brand small { margin-block-start: 3px; }
+  .search { max-width: 620px; }
+  .chips { margin: 14px 0 20px; }
+  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .card a { padding: 12px; }
+  .card h2 { font-size: 15px; }
+  .card .price { font-size: 15px; }
+  [data-page="cart"] .page, [data-page="checkout"] .page { max-width: 960px; }
+  [data-page="done"] .page { max-width: 640px; }
+}
+
+@media (min-width: 760px) {
+  [data-page="book"] .page { max-width: 1020px; }
+  .book {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr);
+    align-items: start;
+    gap: 28px;
+  }
+  .book-cover { margin: 0; }
+  .book-cover img, .book-cover .cover-ph { width: 100%; max-width: 280px; }
+  .book h1 { font-size: 28px; }
+  .related ul {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-flow: row;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+  }
+  .cart-layout, .checkout-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 18px;
+  }
+  .cart-total { margin: 0; }
+  .checkout-layout .order-summary { grid-column: 2; grid-row: 1; margin: 0; }
+  .checkout-layout .checkout-form { grid-column: 1; grid-row: 1; }
+}
+
+@media (min-width: 960px) {
+  .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1200px) {
+  .grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
