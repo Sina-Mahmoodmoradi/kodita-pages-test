@@ -1,0 +1,18 @@
+<template data-cart-row>
+  <li class="panel cart-item">
+    <a class="cart-cover" data-book-link tabindex="-1" aria-hidden="true"><img data-cover alt="" width="52" height="76"></a>
+    <div class="cart-item-body">
+      <a class="cart-title" data-book-link data-title></a>
+      <p class="muted" data-unit-price></p>
+      <small data-limit hidden>همهٔ موجودی در سبد شماست.</small>
+      <div class="cart-controls">
+        <div class="stepper" aria-label="تعداد کتاب">
+          <button type="button" data-op="inc">+</button>
+          <output data-quantity></output>
+          <button type="button" data-op="dec">−</button>
+        </div>
+        <button class="remove" type="button" data-op="remove">حذف</button>
+      </div>
+    </div>
+  </li>
+</template>

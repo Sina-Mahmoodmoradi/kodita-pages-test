@@ -72,10 +72,13 @@ export function watchCart(render) {
 
 function updateBadge(cart) {
   const count = [...cart.values()].reduce((sum, quantity) => sum + quantity, 0);
-  const badge = document.querySelector("[data-cart-count]");
-  badge.textContent = fa(count);
-  badge.hidden = count === 0;
-  badge.closest("a").setAttribute("aria-label", count ? `سبد خرید، ${fa(count)} کتاب` : "سبد خرید");
+  for(const badge of document.querySelectorAll("[data-cart-count]")){
+    if(badge.textContent!==fa(count)&&count&&!matchMedia('(prefers-reduced-motion: reduce)').matches)
+      badge.animate([{transform:'scale(.7)'},{transform:'scale(1.4)'},{transform:'scale(1)'}],{duration:320});
+    badge.textContent=fa(count);
+    badge.hidden=count===0;
+    badge.closest("a").setAttribute("aria-label",count ? `سبد خرید، ${fa(count)} کتاب` : "سبد خرید");
+  }
 }
 
 updateBadge(readCart());

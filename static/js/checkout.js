@@ -1,3 +1,4 @@
+import "./common.js";
 import { asciiDigits, readCart, saveCart, watchCart } from "./cart.js";
 import { clearReceipt, saveReceipt } from "./receipt.js";
 import { renderSummary } from "./summary.js";
@@ -62,3 +63,13 @@ form.addEventListener("submit", (event) => {
 
 render(readCart());
 watchCart(render);
+
+document.querySelector('[data-sample]').onclick=()=>{
+  const values={'customer-name':'سارا نمونه',phone:'۰۹۰۰۰۰۰۰۰۰۰',city:'شیراز',address:'خیابان نمونه، کوچهٔ کتاب، پلاک ۱۲'};
+  for(const [id,value] of Object.entries(values)){
+    const field=document.getElementById(id);
+    field.value=value;
+    validate(field);
+  }
+  submit.focus();
+};

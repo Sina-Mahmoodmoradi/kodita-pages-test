@@ -1,4 +1,5 @@
-import { readReceipt } from "./receipt.js";
+import "./common.js";
+import { readReceipt, clearReceipt } from "./receipt.js";
 import { renderSummary } from "./summary.js";
 
 const receipt = readReceipt();
@@ -9,3 +10,5 @@ if (receipt) {
   document.querySelector("[data-reference]").textContent = receipt.number;
   renderSummary(receipt.cart);
 }
+
+document.querySelector("[data-restart]").addEventListener("click", clearReceipt);

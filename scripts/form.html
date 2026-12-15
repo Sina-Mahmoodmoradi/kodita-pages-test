@@ -1,0 +1,30 @@
+  <form class="panel checkout-form" autocomplete="off" novalidate>
+    <p class="demo-note">این یک نمونه‌کار است. اطلاعات فرم ذخیره یا ارسال نمی‌شود.</p>
+    <button class="sample" type="button" data-sample>پر کردن با اطلاعات نمونه</button>
+    <div class="field">
+      <label for="customer-name">نام و نام خانوادگی</label>
+      <input id="customer-name" required maxlength="100" aria-describedby="name-error">
+      <p class="field-error" id="name-error" hidden>نام و نام خانوادگی را وارد کنید.</p>
+    </div>
+    <div class="field">
+      <label for="phone">شمارهٔ موبایل</label>
+      <input id="phone" type="tel" inputmode="numeric" dir="ltr" placeholder="۰۹۱۲۳۴۵۶۷۸۹" required maxlength="20" aria-describedby="phone-error">
+      <p class="field-error" id="phone-error" hidden>شماره باید ۱۱ رقم باشد و با ۰۹ شروع شود.</p>
+    </div>
+    <div class="field">
+      <label for="city">شهر</label>
+      <input id="city" required maxlength="80" aria-describedby="city-error">
+      <p class="field-error" id="city-error" hidden>نام شهر را وارد کنید.</p>
+    </div>
+    <div class="field">
+      <label for="address">آدرس</label>
+      <textarea id="address" rows="3" required maxlength="500" aria-describedby="address-error"></textarea>
+      <p class="field-error" id="address-error" hidden>آدرس را وارد کنید.</p>
+    </div>
+    <div class="field">
+      <label for="notes">توضیحات <span class="muted">(اختیاری)</span></label>
+      <textarea id="notes" rows="2" maxlength="500"></textarea>
+    </div>
+    <p class="notice warn" data-checkout-error role="status" hidden></p>
+    <button class="btn" type="submit" disabled>ثبت سفارش آزمایشی</button>
+  </form>
